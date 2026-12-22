@@ -6,3 +6,6 @@ node_modules/
 fluid dynamics simulator around various things in motion, with accurate equations.md
 CLAUDE.md
 Shortcuts.md
+
+# Build notes, kept local
+/docs/PROMPTS.md

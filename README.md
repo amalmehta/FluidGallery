@@ -22,7 +22,6 @@ flowchart LR
 - [Validation: every number checked, with the commands](docs/VALIDATION.md)
 - [System design, decisions and limits](docs/SYSTEM-DESIGN.md)
 - [What's where](docs/FILE-STRUCTURE.md)
-- [Prompt log](docs/PROMPTS.md)
 
 2D and low Reynolds number (20–800): the mechanisms carry over to real drones and fish, the exact numbers don't. Each sim states its own limits.
 
